@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Harbour Sixty — Weekly Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- NAV -->
+    <nav class="nav">
+      <span class="brand">Harbour Sixty</span>
+      <a href="./">Overview</a>
+      <a href="weekly" class="active">Weekly Report</a>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="eyebrow">Harbour Sixty × Evan Romano</div>
+      <h1>Weekly <span class="accent">Report</span></h1>
+      <p class="subtitle">Each week gets a tab: a quick read on what we shipped, with any item expandable for the detail — plus a clear plan for what's next and exactly what we need from you.</p>
+    </header>
+
+    <!-- TABS + CONTENT (rendered from data) -->
+    <div class="tabbar" id="tabbar"></div>
+    <div id="tab-content"></div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        <div>Updated weekly · <span style="color: var(--text);">latest: July 1, 2026</span></div>
+        <div style="margin-top: 4px;">For Harbour Sixty Steakhouse Inc.</div>
+      </div>
+      <div>
+        <div class="signature">— Evan Romano</div>
+        <div style="margin-top: 4px;"><a href="mailto:romano.evan@gmail.com">romano.evan@gmail.com</a></div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // ============================================================
+    // Weekly report data — append one entry per week.
+    // type: "recap"  -> headline + expandable highlights
+    // type: "plan"   -> headline + focus list + needs-by-person
+    // ============================================================
+    const weeks = [
+      {
+        id: "week-may-18",
+        label: "Week of May 18",
+        range: "May 18 – 24, 2026",
+        type: "recap",
+        headline: "Foundation built — your whole site now has an independent copy you'll own.",
+        highlights: [
+          {
+            title: "We mapped exactly how your site is built and hosted",
+            detail: "Audited your live website (a fast static site backed by the Sanity content system), mapped where it's hosted and how the domains are set up, and confirmed the full scope before touching anything."
+          },
+          {
+            title: "We set up three new accounts in Harbour Sixty's name — and you own all of them",
+            detail: "Created a GitHub account (where your website's code lives), a Cloudflare account (which hosts and serves the live site to visitors), and a Sanity account (the content system and editor where menus, photos and hours are managed). Everything now sits under Harbour Sixty's ownership — nothing locked behind a previous developer or any third party."
+          },
+          {
+            title: "All your website content was moved into your new Sanity account",
+            detail: "Exported all 274 content items plus every image (and kept a full backup), then imported everything into your new Sanity account and checked it item-for-item against the original. The previous developer never handed over the editor, so we rebuilt it from scratch (all 29 content types) — meaning you owe nothing to anyone to finish this."
+          },
+          {
+            title: "The full site is rebuilt on the new setup, with code and hosting connected for automatic updates",
+            detail: "Your GitHub and Cloudflare accounts are wired together so the site redeploys itself whenever a change is made — no manual steps. The entire site runs on the new setup, pulling from your new content system, with zero links back to the old one. Your current live site was never touched — all of this happened safely in parallel."
+          },
+          {
+            title: "Your content editor is live, and edits now publish automatically",
+            detail: "The editor where you and Alexandra will manage menus, photos, hours and more is deployed. When you publish a change, the site rebuilds itself within a minute or two — we tested this end to end."
+          },
+          {
+            title: "Groundwork laid for Arianna's own domain",
+            detail: "Agreed the approach — Arianna gets its own domain and landing page while staying linked from the main site — and pre-wired the code so flipping it on later is a one-line change."
+          }
+        ]
+      },
+      {
+        id: "week-may-25",
+        label: "Week of May 25",
+        range: "May 25 – 31, 2026",
+        type: "recap",
+        headline: "Access secured, Arianna domain locked in, and the SEO groundwork started — everything queued for the cutover.",
+        highlights: [
+          {
+            title: "Got the access we needed from William and Alex to take both domains over cleanly",
+            detail: "Coordinated with William on IT side and Alex on accounts, and now hold the access required to make the registrar and DNS changes on both harbour60.com and ariannarestaurant.com without depending on the previous setup."
+          },
+          {
+            title: "ariannarestaurant.com is registered under Harbour Sixty",
+            detail: "Alex registered the domain this week. It's now lined up to point at the new Arianna page on the unified site, so the Arianna brand has its own front door without us needing to maintain a second separate site."
+          },
+          {
+            title: "Started the backend SEO groundwork on the homepage",
+            detail: "First pass on page metadata, structured data (so search engines understand what type of business and pages they're looking at), canonical URLs, and image alt text. Invisible to visitors, but it begins teaching Google and social platforms what each page is. SEO compounds over months, so getting this in before go-live means the new domain starts with a clean foundation rather than playing catch-up."
+          },
+          {
+            title: "Final preview pass and parity check, ready for cutover",
+            detail: "Re-verified the new build matches the current live site item-for-item and confirmed the safe-cutover plan: no email at risk, one-click rollback ready, and 9am EST chosen as a low-traffic window well clear of service."
+          }
+        ]
+      },
+      {
+        id: "week-jun-1",
+        label: "Week of Jun 1",
+        range: "Jun 1 – 7, 2026",
+        type: "recap",
+        headline: "Both harbour60.com and ariannarestaurant.com went live on the new site — cleanly, with no email at risk.",
+        highlights: [
+          {
+            title: "Cut both domains over to the new site",
+            detail: "Pointed harbour60.com at the new build and ariannarestaurant.com at the Arianna experience — both running on the one system you now own. We ran it as a careful, staged switch with a one-click rollback ready, and made sure your email was never at any risk during the change."
+          },
+          {
+            title: "Confirmed the secure connection and watched both sites after go-live",
+            detail: "Verified SSL (the padlock) on both domains and checked that every page resolved correctly right after the switch, so the transition was invisible to guests."
+          },
+          {
+            title: "Built and polished the transition between Harbour Sixty and Arianna",
+            detail: "Tuned the 'elevator' animation that carries guests between the Harbour Sixty and Arianna sites, including a smooth fade so the jump between the two brands never feels abrupt."
+          },
+          {
+            title: "Fixed how page descriptions were being read",
+            detail: "Corrected a behind-the-scenes field mismatch so each page shows the description we wrote in Google's results, instead of a random snippet pulled from the page."
+          }
+        ]
+      },
+      {
+        id: "week-jun-8",
+        label: "Week of Jun 8",
+        range: "Jun 8 – 14, 2026",
+        type: "recap",
+        headline: "Laid the technical SEO foundation so Google can properly find, index, and understand the new site.",
+        highlights: [
+          {
+            title: "Added a sitemap and robots file so Google can find every page",
+            detail: "A sitemap lists all your pages for search engines, and a robots file tells them what they're free to crawl. Both are now live on both domains — the basics Google looks for first when indexing a site."
+          },
+          {
+            title: "Set canonical URLs so your two domains reinforce each other",
+            detail: "Because Arianna runs on its own domain from the same system, search engines could otherwise see it as duplicate content. Canonical tags tell Google which address is the 'official' one for each page, so the two domains strengthen each other instead of competing."
+          },
+          {
+            title: "Wrote proper page descriptions across the site",
+            detail: "Each page now carries a description written the way you'd want it to read in Google results, rather than a random snippet Google would otherwise scrape from the page. Invisible on the site itself, but it's exactly what people see in search listings."
+          }
+        ]
+      },
+      {
+        id: "week-jun-15",
+        label: "Week of Jun 15",
+        range: "Jun 15 – 21, 2026",
+        type: "recap",
+        headline: "Cleared your list of content-edit fixes — all tested in a real browser and live on both sites.",
+        highlights: [
+          {
+            title: "Fixed the hours so editing them actually updates the website",
+            detail: "Your hours weren't responding to edits in the content system because they were locked into the page's code. We connected them to your content editor, so the hours you publish now show on the site (we confirmed this against your editor line-for-line). Every other content type — policies, team, contact details — already worked this way; hours was the one gap, now closed."
+          },
+          {
+            title: "Temporarily hid the Team section, as requested",
+            detail: "With the recent staff changes, we switched off the Team page so outdated headshots and bios aren't showing. Nothing was deleted — it's a one-line switch to turn back on once the new photos and bios are ready."
+          },
+          {
+            title: "Added the events email everywhere it was missing",
+            detail: "The events contact email now appears on the homepage and inside the Contact menu, right beside the reservations email, so guests planning an event always have the right address."
+          },
+          {
+            title: "Every 'Private Dining' link now points to the H60 Events page",
+            detail: "Across the main site, the Harbour Sixty page, and the Arianna page — the menu, the in-page links, and the Private Dining sections themselves — clicking 'Private Dining' now takes guests straight to the Events page where they can actually plan and book."
+          },
+          {
+            title: "Reordered the main menu to Arianna, H60 Events, Harbour Sixty",
+            detail: "Updated the order of the three brands in the navigation to match your preference."
+          },
+          {
+            title: "Caught and fixed a few broken links along the way",
+            detail: "While in the code we found and fixed a non-working Reservations button on Arianna's mobile menu and a couple of mis-pointed links — small things that would have quietly frustrated guests."
+          },
+          {
+            title: "Tested everything in a real browser, then shipped it live",
+            detail: "Drove an automated browser through every change — desktop and mobile — clicking each link and checking each screen, so nothing was assumed. Once verified, we published it all to both harbour60.com and ariannarestaurant.com and re-checked the live sites to confirm each piece landed."
+          }
+        ]
+      },
+      {
+        id: "week-jun-22",
+        label: "Week of Jun 22",
+        range: "Jun 22 – 28, 2026",
+        type: "recap",
+        headline: "Made both sites meaningfully faster, taught Google exactly what they are, and cleared two more content fixes — all live after a full staff-level review.",
+        highlights: [
+          {
+            title: "Turned compression back on — the sites are noticeably lighter and faster",
+            detail: "We found a single mis-set line that was silently switching off compression for every page, so the site was sending far more data than it needed to. Turned it back on: the main styling file alone dropped about 82% over the wire (from ~78 KB to ~14 KB), and the same fix applies to every page. We also set long-term caching so repeat visits load almost instantly. Page speed isn't just nicer for guests — it's something Google measures and rewards."
+          },
+          {
+            title: "Hero videos no longer flash blank while they load",
+            detail: "The large background videos used to show an empty black screen for a beat before playing. We added a still 'poster' frame that appears instantly, so the top of every page looks intentional from the first moment — and cached those frames so they're instant on return visits."
+          },
+          {
+            title: "Told Google and AI search that these are restaurants",
+            detail: "Added structured data — invisible labels, in a format search engines read directly, spelling out that Harbour Sixty is a steakhouse and Arianna is an Italian restaurant, with the address, price level, location, and that you take reservations. This is what lets Google build the richer listing and helps AI search tools describe you correctly. We deliberately left hours out of this layer — Google pulls hours from your Business Profile, which stays the single source of truth, so nothing here can ever conflict with it."
+          },
+          {
+            title: "Two more content fixes: Arianna capacity and the Harbour Sixty events section",
+            detail: "Added '50 standing' to the Arianna Half Buyout capacity list, and cleaned up the 'Elevate Your Occasion' section on the Harbour Sixty page by removing the two room photo blocks you flagged. Both live on the site."
+          },
+          {
+            title: "Checked where you stand in Google — and found old pages to clear",
+            detail: "Google has already started picking up the new site, and Arianna's new domain is clean. But the previous WordPress site left stale pages in Google's index for harbour60.com — including a spam page from a past site compromise. None of that is on your new site, but the next step is setting up Google Search Console to submit the sitemaps and force those old pages out. That needs one quick verification step from you."
+          },
+          {
+            title: "Ran a full staff-level engineering review before anything shipped",
+            detail: "Before going live we put every change through an in-depth review — caching, front-end, SEO correctness, and a clean merge test. It caught a few things (a caching gap on the hero images, a couple of structured-data details) which we fixed and re-verified against the live sites before calling it done."
+          }
+        ]
+      },
+      {
+        id: "week-jul-13",
+        label: "Week of Jul 13",
+        range: "Jul 13 – 19, 2026",
+        type: "recap",
+        headline: "Shared links now show a proper preview card, every image is labelled for search and accessibility, and each page has a clear main heading — all live after a full review.",
+        highlights: [
+          {
+            title: "Sharing any page now shows a photo, title, and description",
+            detail: "Until now, pasting a harbour60.com or Arianna link into iMessage, WhatsApp, Facebook, LinkedIn, or Slack showed a bare link with no image. We added social 'preview cards' across every page, so a shared link now renders with your brand image, the page title, and a short description — the difference between a link people scroll past and one they click. Each site correctly shows its own web address."
+          },
+          {
+            title: "Every image is now labelled for search and screen readers",
+            detail: "The events page had 62 gallery photos with no text labels, which hurts image search and accessibility. Every image now carries a descriptive label, so Google can index them and screen-reader users know what each one shows."
+          },
+          {
+            title: "Each page now has one clear main heading",
+            detail: "Search engines expect a single, clear headline on every page stating what it's about, and a few pages were missing one. We added them — visible where it fit the design, and behind the scenes where a page leads with a logo instead of text — so search engines understand each page at a glance."
+          },
+          {
+            title: "Tightened the events page description for search results",
+            detail: "The events page description was long enough that Google would cut it off mid-sentence. Trimmed it to a clean, complete line that reads well in results."
+          },
+          {
+            title: "Full review before anything went live",
+            detail: "An independent engineering + accessibility review checked every change against the live site before publishing — confirming nothing broke, the previews render correctly on each domain, and the site is measurably better for search and accessibility. Google Search Console is the last SEO-foundation step, coming next."
+          }
+        ]
+      },
+      {
+        id: "week-aug-3",
+        label: "Week of Aug 3",
+        range: "Aug 3 – 9, 2026",
+        type: "recap",
+        headline: "New page titles and descriptions are live for Google.",
+        highlights: [
+          {
+            title: "Rewrote the titles and descriptions people see in search results",
+            detail: "The home, Harbour Sixty, Arianna and Events pages now use titles and descriptions built around what guests search for, such as 'Toronto steakhouse' and 'private event spaces Toronto'. They live in your content editor, so you can change them any time."
+          }
+        ]
+      },
+      {
+        id: "week-aug-24",
+        label: "Week of Aug 24",
+        range: "Aug 24 – 30, 2026",
+        type: "recap",
+        headline: "Arianna's new Instagram account is linked across the site.",
+        highlights: [
+          {
+            title: "Updated Arianna's Instagram",
+            detail: "The Contact menu now shows and links to @arianna.restaurant."
+          }
+        ]
+      },
+      {
+        id: "week-nov-30",
+        label: "Week of Nov 30",
+        range: "Nov 30 – Dec 6, 2026",
+        type: "recap",
+        headline: "Google can now read your full menus and event spaces, and Search Console is set up for both sites.",
+        highlights: [
+          {
+            title: "Every menu tab can be read by Google",
+            detail: "Google used to see only the first menu on each restaurant page. It can now read all of them: 440 items for Harbour Sixty and 139 for Arianna, with nothing changed for guests."
+          },
+          {
+            title: "Google Search Console is set up for harbour60.com and ariannarestaurant.com",
+            detail: "This is Google's free dashboard for a website. Both sitemaps were accepted, the four main pages were submitted, and we asked Google to remove an old spam page left over from the previous website."
+          },
+          {
+            title: "Described your event spaces, booking links and Instagram accounts to Google",
+            detail: "All seven event spaces now carry their name, floor, capacity and photo in the format search engines read. The OpenTable links and both Instagram accounts are included too."
+          },
+          {
+            title: "Each page has its own share photo, and every Arianna photo has a description",
+            detail: "A shared Arianna link now shows Arianna instead of the building. We also added descriptions to the Arianna photos that were still missing them, and corrected the postal code in the map link."
+          }
+        ]
+      },
+      {
+        id: "week-dec-7",
+        label: "Week of Dec 7",
+        range: "Dec 7 – 13, 2026",
+        type: "recap",
+        headline: "You now have a website pop-up you control yourselves, already in use for holiday hours.",
+        highlights: [
+          {
+            title: "Added a pop-up you can run from the content editor",
+            detail: "Write a message, choose which pages it appears on, set when it starts and stops, and decide how often guests see it. On phones it shows as a small card at the bottom, so it never blocks the page. Your holiday hours are up now and will come down on their own in the new year."
+          },
+          {
+            title: "Published edits always use the newest content",
+            detail: "We closed a gap where the site could rebuild with a slightly older copy of your content right after you pressed Publish. What you publish is now what goes live."
+          }
+        ]
+      }
+    ];
+
+    const tabbar = document.getElementById("tabbar");
+    const content = document.getElementById("tab-content");
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function renderRecap(w) {
+      return `
+        <div class="week-head">
+          <div class="week-eyebrow">${esc(w.label)} · ${esc(w.range)}</div>
+          <div class="week-headline">${esc(w.headline)}</div>
+        </div>
+        <p class="section-intro">Click any item to see the detailed breakdown.</p>
+        ${w.highlights.map(h => `
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span class="marker"></span>
+              <span class="htitle">${esc(h.title)}</span>
+              <span class="chev">▾</span>
+            </div>
+            <div class="accordion-detail"><div class="accordion-detail-inner">${esc(h.detail)}</div></div>
+          </div>`).join("")}`;
+    }
+
+    function renderPlan(w) {
+      return `
+        <div class="week-head">
+          <div class="week-eyebrow">${esc(w.label)} · ${esc(w.range)}</div>
+          <div class="week-headline">${esc(w.headline)}</div>
+        </div>
+        <div class="plan-focus">
+          <div class="panel accent">
+            <div class="panel-title">Focus next week</div>
+            <ul>${w.focus.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+          </div>
+        </div>
+        <div class="section-eyebrow">What we need from you</div>
+        <h2 style="margin-bottom: 24px;">Who we need — and exactly what for</h2>
+        ${w.needs.map(n => `
+          <div class="needs-person">
+            <div class="needs-who">${esc(n.who)}</div>
+            ${n.role ? `<div class="needs-role">${esc(n.role)}</div>` : ""}
+            <ul class="needs-asks">${n.asks.map(a => `<li>${esc(a)}</li>`).join("")}</ul>
+          </div>`).join("")}`;
+    }
+
+    function render(activeId) {
+      tabbar.innerHTML = weeks.map(w => `
+        <button class="tab ${w.type === "plan" ? "is-plan" : ""} ${w.id === activeId ? "active" : ""}" data-id="${w.id}">
+          <span class="tab-label">${esc(w.label)}</span>
+          <span class="tab-sub">${esc(w.range)}</span>
+        </button>`).join("");
+
+      const w = weeks.find(x => x.id === activeId);
+      content.innerHTML = w.type === "plan" ? renderPlan(w) : renderRecap(w);
+
+      tabbar.querySelectorAll(".tab").forEach(btn =>
+        btn.addEventListener("click", () => render(btn.dataset.id))
+      );
+      content.querySelectorAll(".accordion-header").forEach(h =>
+        h.addEventListener("click", () => h.parentElement.classList.toggle("open"))
+      );
+    }
+
+    // Default to the most recent recap week (lead with progress); "Next Week" is one click away.
+    const lastRecap = [...weeks].reverse().find(w => w.type === "recap");
+    render((lastRecap || weeks[0]).id);
+  </script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Harbour Sixty — Website Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- NAV -->
+    <nav class="nav">
+      <span class="brand">Harbour Sixty</span>
+      <a href="./" class="active">Overview</a>
+      <a href="weekly">Weekly Report</a>
+    </nav>
+
+    <!-- HERO -->
+    <header class="home-hero">
+      <div class="eyebrow">Harbour Sixty × Evan Romano</div>
+      <h1>Website <span class="accent">Project</span></h1>
+      <div class="hero-status">Live · Final stretch · harbour60.com and ariannarestaurant.com are both live, the search foundation is in place, and your team is publishing its own updates. What is left: full account access for your team, the last editable text, faster loading on phones, and the walkthrough.</div>
+      <a class="hero-ask" href="weekly">Latest: full menus readable by Google, Search Console set up for both sites, and a website pop-up you control. See the Weekly Report →</a>
+    </header>
+
+    <!-- WORKSTREAM BOARD -->
+    <section class="board">
+      <div class="board-head">
+        <div class="section-eyebrow">The work</div>
+        <h2>Five workstreams</h2>
+      </div>
+
+      <!-- 01 Main Domain -->
+      <div class="ws-row">
+        <button class="ws-header" type="button">
+          <span class="ws-num">01</span>
+          <div class="ws-text">
+            <div class="ws-name">Main Domain Setup</div>
+            <div class="ws-desc">Cut your primary address over to the live site with a verified secure connection.</div>
+          </div>
+          <div class="ws-meter">
+            <div class="ws-pct green">100%</div>
+            <div class="ws-bar"><div class="ws-fill green" style="width:100%"></div></div>
+            <div class="ws-stage">Live</div>
+          </div>
+          <span class="ws-chev">▾</span>
+        </button>
+        <div class="ws-tasks"><div class="ws-tasks-inner">
+          <div class="task done"><div class="check"></div><div class="label">Map the current domain &amp; confirm a safe cutover (no email at risk)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Final content check + your sign-off on the preview</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Registrar access secured (thanks William)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Switched the domain over to the new site + verified the secure connection</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Confirmed live across all pages — harbour60.com is fully on the new site</div></div>
+        </div></div>
+      </div>
+
+      <!-- 02 Arianna Domain -->
+      <div class="ws-row">
+        <button class="ws-header" type="button">
+          <span class="ws-num">02</span>
+          <div class="ws-text">
+            <div class="ws-name">Arianna Domain Setup</div>
+            <div class="ws-desc">Give Arianna its own domain, pointed at the Arianna experience and treated as its authoritative home.</div>
+          </div>
+          <div class="ws-meter">
+            <div class="ws-pct green">100%</div>
+            <div class="ws-bar"><div class="ws-fill green" style="width:100%"></div></div>
+            <div class="ws-stage">Live</div>
+          </div>
+          <span class="ws-chev">▾</span>
+        </button>
+        <div class="ws-tasks"><div class="ws-tasks-inner">
+          <div class="task done"><div class="check"></div><div class="label">Register ariannarestaurant.com under Harbour Sixty (thanks Alex)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Configured DNS and routing so it lands on the Arianna experience</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Provisioned and verified secure connection (SSL)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Arianna set as the authoritative home for its own content (canonical URLs)</div></div>
+        </div></div>
+      </div>
+
+      <!-- 03 Migration -->
+      <div class="ws-row">
+        <button class="ws-header" type="button">
+          <span class="ws-num">03</span>
+          <div class="ws-text">
+            <div class="ws-name">Website Migration to Your Accounts</div>
+            <div class="ws-desc">Move the content system, code, and hosting into accounts you fully own — nothing locked behind a third party.</div>
+          </div>
+          <div class="ws-meter">
+            <div class="ws-pct">90%</div>
+            <div class="ws-bar"><div class="ws-fill" style="width:90%"></div></div>
+            <div class="ws-stage">Moved · team access left</div>
+          </div>
+          <span class="ws-chev">▾</span>
+        </button>
+        <div class="ws-tasks"><div class="ws-tasks-inner">
+          <div class="task done"><div class="check"></div><div class="label">Create your new Sanity content workspace</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Create your new GitHub organization for the code</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Create your new hosting account</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Move the existing content into your new Sanity workspace</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Move the code into your new GitHub organization</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Move the hosting setup into your new hosting account</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Verify the website runs fully in your new environment</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Final parity check and go-live on both domains</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Alexandra set up as an administrator of the content system</div></div>
+          <div class="task active"><div class="check"></div><div class="label">Add Jeremy or Alexandra as an administrator of the code and hosting accounts</div><div class="meta">Needs email addresses</div></div>
+        </div></div>
+      </div>
+
+      <!-- 04 SEO -->
+      <div class="ws-row">
+        <button class="ws-header" type="button">
+          <span class="ws-num">04</span>
+          <div class="ws-text">
+            <div class="ws-name">SEO Foundation</div>
+            <div class="ws-desc">The behind-the-scenes work so Google and social platforms understand your site — better results, previews, accessibility.</div>
+          </div>
+          <div class="ws-meter">
+            <div class="ws-pct">90%</div>
+            <div class="ws-bar"><div class="ws-fill" style="width:90%"></div></div>
+            <div class="ws-stage">Live · phone speed left</div>
+          </div>
+          <span class="ws-chev">▾</span>
+        </button>
+        <div class="ws-tasks"><div class="ws-tasks-inner">
+          <div class="task done"><div class="check"></div><div class="label">Page descriptions written and live across the site</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Sitemap, robots file, and canonical URLs live (incl. Arianna cross-domain)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Structured data live — tells Google &amp; AI search you're a restaurant (address, cuisine, price, location, reservations)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Site-speed pass live — compression turned on, long-term caching, faster hero load (Core Web Vitals)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Social link previews live — sharing any page now shows a photo, title &amp; description (iMessage, WhatsApp, Facebook, LinkedIn, X)</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Image alt text + page headings — every image labelled for search &amp; accessibility; clear main heading on every page</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Full menus readable by Google: every tab, on both restaurant pages</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Seven event spaces, booking links and Instagram accounts described to Google</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Google Search Console set up for both sites: sitemaps accepted, main pages submitted, old spam page removal requested</div></div>
+          <div class="task active"><div class="check"></div><div class="label">Faster loading on phones</div><div class="meta">In progress</div></div>
+          <div class="task"><div class="check"></div><div class="label">Forward the www addresses to the main ones</div><div class="meta">Next</div></div>
+        </div></div>
+      </div>
+
+      <!-- 05 Editor -->
+      <div class="ws-row">
+        <button class="ws-header" type="button">
+          <span class="ws-num">05</span>
+          <div class="ws-text">
+            <div class="ws-name">Sanity Editor Experience</div>
+            <div class="ws-desc">Make the editor usable enough that you and Alexandra can change any text or image on any page, no developer needed.</div>
+          </div>
+          <div class="ws-meter">
+            <div class="ws-pct">60%</div>
+            <div class="ws-bar"><div class="ws-fill" style="width:60%"></div></div>
+            <div class="ws-stage">In use by your team</div>
+          </div>
+          <span class="ws-chev">▾</span>
+        </button>
+        <div class="ws-tasks"><div class="ws-tasks-inner">
+          <div class="task done"><div class="check"></div><div class="label">Editor rebuilt: menus, photos, hours, policies, event spaces and more are editable</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Hours, events email, Private Dining links and menu order fixed from your list</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Website pop-up with start and end dates, controlled from the editor</div></div>
+          <div class="task done"><div class="check"></div><div class="label">Written guides for the editor, your accounts and Google Search Console</div></div>
+          <div class="task active"><div class="check"></div><div class="label">Make the remaining fixed text editable: home page story, restaurant introductions, address and Instagram links</div><div class="meta">Next</div></div>
+          <div class="task"><div class="check"></div><div class="label">Walkthrough session with Jeremy and Alexandra (recorded)</div></div>
+          <div class="task"><div class="check"></div><div class="label">Final check together, then sign-off</div></div>
+        </div></div>
+      </div>
+    </section>
+
+    <!-- NEEDS -->
+    <section id="needs">
+      <div class="needs-band">
+        <div class="section-eyebrow">Needs you</div>
+        <div class="needs-list">
+          <div class="need">
+            <span class="need-who">Jeremy + Alexandra</span>
+            <span class="need-ask">A 30-minute slot for the content editor walkthrough.</span>
+          </div>
+          <div class="need">
+            <span class="need-who">Jeremy</span>
+            <span class="need-ask">The email addresses to add to your code and hosting accounts, so your team has full control.</span>
+          </div>
+          <div class="need">
+            <span class="need-who">Alexandra</span>
+            <span class="need-ask">A quick check that the hours shown for both restaurants are right.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section>
+      <div class="section-eyebrow">The arc</div>
+      <h2 style="margin-bottom: 32px;">The 5-month rhythm</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">Month 1 · May 20 – Jun 19</div>
+          <div class="timeline-title">Your owned site + domains, live</div>
+          <div class="timeline-desc">Move the site into accounts you own, take it live on harbour60.com, and lay the SEO groundwork.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">Months 2 – 3 · Jun 20 – Aug 19</div>
+          <div class="timeline-title">SEO foundation, in full</div>
+          <div class="timeline-desc">Page descriptions, sitemaps, social link previews, image descriptions and the restaurant details Google reads.</div>
+        </div>
+        <div class="timeline-item active">
+          <div class="timeline-date">Months 4 – 5 and wrap-up</div>
+          <div class="timeline-title">Editor, finishing touches and handoff</div>
+          <div class="timeline-desc">Search Console, the full menus for Google and the website pop-up are live. Remaining: the last editable text, phone speed, account access and the walkthrough.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY LINKS -->
+    <section>
+      <div class="section-eyebrow">Quick access</div>
+      <h2 style="margin-bottom: 32px;">Key links</h2>
+
+      <div class="links-grid">
+        <a class="link-card" href="https://harbour60.com" target="_blank" rel="noopener">
+          <div class="link-status"><span class="dot"></span> Live</div>
+          <div class="link-title">Current Website</div>
+          <div class="link-url">harbour60.com</div>
+          <div class="link-desc">Your live site today.</div>
+        </a>
+
+        <a class="link-card" href="https://ariannarestaurant.com" target="_blank" rel="noopener">
+          <div class="link-status"><span class="dot"></span> Live</div>
+          <div class="link-title">Arianna Website</div>
+          <div class="link-url">ariannarestaurant.com</div>
+          <div class="link-desc">Arianna's own live domain, on the new setup.</div>
+        </a>
+
+        <a class="link-card" href="weekly">
+          <div class="link-status"><span class="dot"></span> Live</div>
+          <div class="link-title">Weekly Report</div>
+          <div class="link-url">/weekly</div>
+          <div class="link-desc">What shipped, week by week.</div>
+        </a>
+
+        <a class="link-card" href="https://harbour60.com/harbour-sixty" target="_blank" rel="noopener">
+          <div class="link-status"><span class="dot"></span> Live</div>
+          <div class="link-title">Harbour Sixty Page</div>
+          <div class="link-url">harbour60.com/harbour-sixty</div>
+          <div class="link-desc">The steakhouse page on the live site.</div>
+        </a>
+
+        <a class="link-card" href="https://harbour-sixty.sanity.studio" target="_blank" rel="noopener">
+          <div class="link-status"><span class="dot"></span> Live</div>
+          <div class="link-title">Content Editor</div>
+          <div class="link-url">harbour-sixty.sanity.studio</div>
+          <div class="link-desc">Where you edit menus, photos, hours and the pop-up.</div>
+        </a>
+
+        <a class="link-card" href="mailto:romano.evan@gmail.com">
+          <div class="link-status"><span class="dot"></span> Anytime</div>
+          <div class="link-title">Your Contact</div>
+          <div class="link-url">Evan Romano</div>
+          <div class="link-desc">romano.evan@gmail.com — questions, approvals, anything.</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>
+        <div>For Harbour Sixty Steakhouse Inc.</div>
+      </div>
+      <div>
+        <div class="signature">— Evan Romano</div>
+        <div style="margin-top: 4px;"><a href="mailto:romano.evan@gmail.com">romano.evan@gmail.com</a></div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    document.querySelectorAll(".ws-header").forEach(function (h) {
+      h.addEventListener("click", function () {
+        h.parentElement.classList.toggle("open");
+      });
+    });
+  </script>
+</body>
+</html>
